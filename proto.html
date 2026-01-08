@@ -1,0 +1,678 @@
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8"><title>Data</title>
+</head>
+<body>
+    <h3>use proto_blog_db;<br>
+select * from article;
+</h3>
+<table border=1>
+<tr>
+<td bgcolor=silver class='medium'>idarticle</td>
+<td bgcolor=silver class='medium'>title</td>
+<td bgcolor=silver class='medium'>content</td>
+<td bgcolor=silver class='medium'>date_publication</td>
+<td bgcolor=silver class='medium'>publication_status</td>
+<td bgcolor=silver class='medium'>iduser</td>
+<td bgcolor=silver class='medium'>idcategory</td>
+</tr>
+
+<tr>
+<td class='normal' valign='top'>1</td>
+<td class='normal' valign='top'>article1</td>
+<td class='normal' valign='top'>11111</td>
+<td class='normal' valign='top'>NULL</td>
+<td class='normal' valign='top'>1</td>
+<td class='normal' valign='top'>111</td>
+<td class='normal' valign='top'>NULL</td>
+</tr>
+
+<tr>
+<td class='normal' valign='top'>2</td>
+<td class='normal' valign='top'>article2</td>
+<td class='normal' valign='top'>222222</td>
+<td class='normal' valign='top'>NULL</td>
+<td class='normal' valign='top'>1</td>
+<td class='normal' valign='top'>222</td>
+<td class='normal' valign='top'>NULL</td>
+</tr>
+
+<tr>
+<td class='normal' valign='top'>4</td>
+<td class='normal' valign='top'>life update</td>
+<td class='normal' valign='top'>44444</td>
+<td class='normal' valign='top'>NULL</td>
+<td class='normal' valign='top'>1</td>
+<td class='normal' valign='top'>333</td>
+<td class='normal' valign='top'>NULL</td>
+</tr>
+
+<tr>
+<td class='normal' valign='top'>7</td>
+<td class='normal' valign='top'>life update</td>
+<td class='normal' valign='top'>777777777</td>
+<td class='normal' valign='top'>NULL</td>
+<td class='normal' valign='top'>1</td>
+<td class='normal' valign='top'>333</td>
+<td class='normal' valign='top'>NULL</td>
+</tr>
+
+<tr>
+<td class='normal' valign='top'>8</td>
+<td class='normal' valign='top'>article8</td>
+<td class='normal' valign='top'>888888888</td>
+<td class='normal' valign='top'>NULL</td>
+<td class='normal' valign='top'>1</td>
+<td class='normal' valign='top'>NULL</td>
+<td class='normal' valign='top'>NULL</td>
+</tr>
+
+<tr>
+<td class='normal' valign='top'>10</td>
+<td class='normal' valign='top'>study hacks</td>
+<td class='normal' valign='top'>Texte exemple</td>
+<td class='normal' valign='top'>NULL</td>
+<td class='normal' valign='top'>0</td>
+<td class='normal' valign='top'>333</td>
+<td class='normal' valign='top'>NULL</td>
+</tr>
+
+<tr>
+<td class='normal' valign='top'>11</td>
+<td class='normal' valign='top'>study hacks</td>
+<td class='normal' valign='top'>Texte exemple</td>
+<td class='normal' valign='top'>NULL</td>
+<td class='normal' valign='top'>0</td>
+<td class='normal' valign='top'>333</td>
+<td class='normal' valign='top'>NULL</td>
+</tr>
+
+<tr>
+<td class='normal' valign='top'>12</td>
+<td class='normal' valign='top'>study hacks</td>
+<td class='normal' valign='top'>Texte exemple</td>
+<td class='normal' valign='top'>NULL</td>
+<td class='normal' valign='top'>0</td>
+<td class='normal' valign='top'>333</td>
+<td class='normal' valign='top'>NULL</td>
+</tr>
+</table>
+<h3>SELECT * FROM user <br>
+WHERE name LIKE 'el%';
+
+</h3>
+<table border=1>
+<tr>
+<td bgcolor=silver class='medium'>iduser</td>
+<td bgcolor=silver class='medium'>name</td>
+<td bgcolor=silver class='medium'>email</td>
+<td bgcolor=silver class='medium'>password</td>
+</tr>
+
+<tr>
+<td class='normal' valign='top'>560</td>
+<td class='normal' valign='top'>elamri</td>
+<td class='normal' valign='top'>elamri@tst.com</td>
+<td class='normal' valign='top'>1234</td>
+</tr>
+
+<tr>
+<td class='normal' valign='top'>559</td>
+<td class='normal' valign='top'>elmardi</td>
+<td class='normal' valign='top'>elmardi@tst.com</td>
+<td class='normal' valign='top'>1234</td>
+</tr>
+</table>
+<h3>
+    select * from article <br>
+where iduser = 333 <br>
+order by title asc;
+</h3>
+<table border=1>
+<tr>
+<td bgcolor=silver class='medium'>idarticle</td>
+<td bgcolor=silver class='medium'>title</td>
+<td bgcolor=silver class='medium'>content</td>
+<td bgcolor=silver class='medium'>date_publication</td>
+<td bgcolor=silver class='medium'>publication_status</td>
+<td bgcolor=silver class='medium'>iduser</td>
+<td bgcolor=silver class='medium'>idcategory</td>
+</tr>
+
+<tr>
+<td class='normal' valign='top'>4</td>
+<td class='normal' valign='top'>life update</td>
+<td class='normal' valign='top'>44444</td>
+<td class='normal' valign='top'>NULL</td>
+<td class='normal' valign='top'>1</td>
+<td class='normal' valign='top'>333</td>
+<td class='normal' valign='top'>NULL</td>
+</tr>
+
+<tr>
+<td class='normal' valign='top'>7</td>
+<td class='normal' valign='top'>life update</td>
+<td class='normal' valign='top'>777777777</td>
+<td class='normal' valign='top'>NULL</td>
+<td class='normal' valign='top'>1</td>
+<td class='normal' valign='top'>333</td>
+<td class='normal' valign='top'>NULL</td>
+</tr>
+
+<tr>
+<td class='normal' valign='top'>10</td>
+<td class='normal' valign='top'>study hacks</td>
+<td class='normal' valign='top'>Texte exemple</td>
+<td class='normal' valign='top'>NULL</td>
+<td class='normal' valign='top'>0</td>
+<td class='normal' valign='top'>333</td>
+<td class='normal' valign='top'>NULL</td>
+</tr>
+
+<tr>
+<td class='normal' valign='top'>11</td>
+<td class='normal' valign='top'>study hacks</td>
+<td class='normal' valign='top'>Texte exemple</td>
+<td class='normal' valign='top'>NULL</td>
+<td class='normal' valign='top'>0</td>
+<td class='normal' valign='top'>333</td>
+<td class='normal' valign='top'>NULL</td>
+</tr>
+
+<tr>
+<td class='normal' valign='top'>12</td>
+<td class='normal' valign='top'>study hacks</td>
+<td class='normal' valign='top'>Texte exemple</td>
+<td class='normal' valign='top'>NULL</td>
+<td class='normal' valign='top'>0</td>
+<td class='normal' valign='top'>333</td>
+<td class='normal' valign='top'>NULL</td>
+</tr>
+</table>
+<h3>SELECT * FROM article <br>
+WHERE date_publication > '2026-01-02' <br>
+ORDER BY date_publication ASC;</h3>
+<table border=1>
+<tr>
+<td bgcolor=silver class='medium'>idarticle</td>
+<td bgcolor=silver class='medium'>title</td>
+<td bgcolor=silver class='medium'>content</td>
+<td bgcolor=silver class='medium'>date_publication</td>
+<td bgcolor=silver class='medium'>publication_status</td>
+<td bgcolor=silver class='medium'>iduser</td>
+<td bgcolor=silver class='medium'>idcategory</td>
+</tr>
+
+<tr>
+<td class='normal' valign='top'>2</td>
+<td class='normal' valign='top'>article2</td>
+<td class='normal' valign='top'>222222</td>
+<td class='normal' valign='top'>2026-01-03</td>
+<td class='normal' valign='top'>1</td>
+<td class='normal' valign='top'>222</td>
+<td class='normal' valign='top'>NULL</td>
+</tr>
+
+<tr>
+<td class='normal' valign='top'>12</td>
+<td class='normal' valign='top'>study hacks</td>
+<td class='normal' valign='top'>Texte exemple</td>
+<td class='normal' valign='top'>2026-01-03</td>
+<td class='normal' valign='top'>0</td>
+<td class='normal' valign='top'>333</td>
+<td class='normal' valign='top'>NULL</td>
+</tr>
+
+<tr>
+<td class='normal' valign='top'>11</td>
+<td class='normal' valign='top'>study hacks</td>
+<td class='normal' valign='top'>Texte exemple</td>
+<td class='normal' valign='top'>2026-01-04</td>
+<td class='normal' valign='top'>0</td>
+<td class='normal' valign='top'>333</td>
+<td class='normal' valign='top'>NULL</td>
+</tr>
+
+<tr>
+<td class='normal' valign='top'>7</td>
+<td class='normal' valign='top'>life update</td>
+<td class='normal' valign='top'>777777777</td>
+<td class='normal' valign='top'>2026-01-06</td>
+<td class='normal' valign='top'>1</td>
+<td class='normal' valign='top'>333</td>
+<td class='normal' valign='top'>NULL</td>
+</tr>
+
+<tr>
+<td class='normal' valign='top'>8</td>
+<td class='normal' valign='top'>article8</td>
+<td class='normal' valign='top'>888888888</td>
+<td class='normal' valign='top'>2026-01-08</td>
+<td class='normal' valign='top'>1</td>
+<td class='normal' valign='top'>NULL</td>
+<td class='normal' valign='top'>NULL</td>
+</tr>
+</table>
+<h3>SELECT * FROM article <br>
+WHERE date_publication = CURDATE();</h3>
+<table border=1>
+<tr>
+<td bgcolor=silver class='medium'>idarticle</td>
+<td bgcolor=silver class='medium'>title</td>
+<td bgcolor=silver class='medium'>content</td>
+<td bgcolor=silver class='medium'>date_publication</td>
+<td bgcolor=silver class='medium'>publication_status</td>
+<td bgcolor=silver class='medium'>iduser</td>
+<td bgcolor=silver class='medium'>idcategory</td>
+</tr>
+
+<tr>
+<td class='normal' valign='top'>8</td>
+<td class='normal' valign='top'>article8</td>
+<td class='normal' valign='top'>888888888</td>
+<td class='normal' valign='top'>2026-01-08</td>
+<td class='normal' valign='top'>1</td>
+<td class='normal' valign='top'>NULL</td>
+<td class='normal' valign='top'>NULL</td>
+</tr>
+</table>
+<h3>
+    select * from article <br>
+where iduser = 333 and publication_status =0;
+</h3>
+<table border=1>
+<tr>
+<td bgcolor=silver class='medium'>idarticle</td>
+<td bgcolor=silver class='medium'>title</td>
+<td bgcolor=silver class='medium'>content</td>
+<td bgcolor=silver class='medium'>date_publication</td>
+<td bgcolor=silver class='medium'>publication_status</td>
+<td bgcolor=silver class='medium'>iduser</td>
+<td bgcolor=silver class='medium'>idcategory</td>
+</tr>
+
+<tr>
+<td class='normal' valign='top'>10</td>
+<td class='normal' valign='top'>study hacks</td>
+<td class='normal' valign='top'>Texte exemple</td>
+<td class='normal' valign='top'>2026-01-02</td>
+<td class='normal' valign='top'>0</td>
+<td class='normal' valign='top'>333</td>
+<td class='normal' valign='top'>NULL</td>
+</tr>
+
+<tr>
+<td class='normal' valign='top'>11</td>
+<td class='normal' valign='top'>study hacks</td>
+<td class='normal' valign='top'>Texte exemple</td>
+<td class='normal' valign='top'>2026-01-04</td>
+<td class='normal' valign='top'>0</td>
+<td class='normal' valign='top'>333</td>
+<td class='normal' valign='top'>NULL</td>
+</tr>
+
+<tr>
+<td class='normal' valign='top'>12</td>
+<td class='normal' valign='top'>study hacks</td>
+<td class='normal' valign='top'>Texte exemple</td>
+<td class='normal' valign='top'>2026-01-03</td>
+<td class='normal' valign='top'>0</td>
+<td class='normal' valign='top'>333</td>
+<td class='normal' valign='top'>NULL</td>
+</tr>
+</table>
+<h3>
+    SELECT COUNT(*) AS total_published <br>
+FROM article a <br>
+JOIN user u ON a.iduser = u.iduser <br>
+WHERE u.name = 'israa' <br>
+  AND a.publication_status = '1';
+</h3>
+<table border=1>
+<tr>
+<td bgcolor=silver class='medium'>total_published</td>
+</tr>
+
+<tr>
+<td class='normal' valign='top'>2</td>
+</tr>
+</table>
+<h3>
+    SELECT DATE(date_publication) AS day, COUNT(*) AS total_articles <br>
+FROM article <br>
+WHERE MONTH(date_publication) = 1  <br>
+AND YEAR(date_publication) = 2026 <br>
+GROUP BY day <br>
+ORDER BY day ASC; <br>
+</h3>
+<table border=1>
+<tr>
+<td bgcolor=silver class='medium'>day</td>
+<td bgcolor=silver class='medium'>total_articles</td>
+</tr>
+
+<tr>
+<td class='normal' valign='top'>2026-01-01</td>
+<td class='normal' valign='top'>2</td>
+</tr>
+
+<tr>
+<td class='normal' valign='top'>2026-01-02</td>
+<td class='normal' valign='top'>1</td>
+</tr>
+
+<tr>
+<td class='normal' valign='top'>2026-01-03</td>
+<td class='normal' valign='top'>2</td>
+</tr>
+
+<tr>
+<td class='normal' valign='top'>2026-01-04</td>
+<td class='normal' valign='top'>1</td>
+</tr>
+
+<tr>
+<td class='normal' valign='top'>2026-01-06</td>
+<td class='normal' valign='top'>1</td>
+</tr>
+
+<tr>
+<td class='normal' valign='top'>2026-01-08</td>
+<td class='normal' valign='top'>1</td>
+</tr>
+</table>
+<h3>update article  <br>
+set date_publication = "2026-01-10" <br>
+where idarticle = 1; <br>
+</h3>
+<table border=1>
+<tr>
+<td bgcolor=silver class='medium'>idarticle</td>
+<td bgcolor=silver class='medium'>title</td>
+<td bgcolor=silver class='medium'>content</td>
+<td bgcolor=silver class='medium'>date_publication</td>
+<td bgcolor=silver class='medium'>publication_status</td>
+<td bgcolor=silver class='medium'>iduser</td>
+<td bgcolor=silver class='medium'>idcategory</td>
+</tr>
+
+<tr>
+<td class='normal' valign='top'>1</td>
+<td class='normal' valign='top'>article1</td>
+<td class='normal' valign='top'>11111</td>
+<td class='normal' valign='top'>2026-01-10</td>
+<td class='normal' valign='top'>1</td>
+<td class='normal' valign='top'>111</td>
+<td class='normal' valign='top'>NULL</td>
+</tr>
+</table>
+<h3>
+    update article <br>
+set publication_status = 0 <br>
+where idarticle =4;
+</h3>
+<table border=1>
+<tr>
+<td bgcolor=silver class='medium'>idarticle</td>
+<td bgcolor=silver class='medium'>title</td>
+<td bgcolor=silver class='medium'>content</td>
+<td bgcolor=silver class='medium'>date_publication</td>
+<td bgcolor=silver class='medium'>publication_status</td>
+<td bgcolor=silver class='medium'>iduser</td>
+<td bgcolor=silver class='medium'>idcategory</td>
+</tr>
+
+<tr>
+<td class='normal' valign='top'>4</td>
+<td class='normal' valign='top'>life update</td>
+<td class='normal' valign='top'>44444</td>
+<td class='normal' valign='top'>2026-01-01</td>
+<td class='normal' valign='top'>0</td>
+<td class='normal' valign='top'>333</td>
+<td class='normal' valign='top'>NULL</td>
+</tr>
+</table>
+<h3>
+    delete from article <br>
+where iduser = 111;
+
+</h3>
+<table border=1>
+<tr>
+<td bgcolor=silver class='medium'>idarticle</td>
+<td bgcolor=silver class='medium'>title</td>
+<td bgcolor=silver class='medium'>content</td>
+<td bgcolor=silver class='medium'>date_publication</td>
+<td bgcolor=silver class='medium'>publication_status</td>
+<td bgcolor=silver class='medium'>iduser</td>
+<td bgcolor=silver class='medium'>idcategory</td>
+</tr>
+
+<tr>
+<td class='normal' valign='top'>2</td>
+<td class='normal' valign='top'>article2</td>
+<td class='normal' valign='top'>222222</td>
+<td class='normal' valign='top'>2026-01-03</td>
+<td class='normal' valign='top'>1</td>
+<td class='normal' valign='top'>222</td>
+<td class='normal' valign='top'>NULL</td>
+</tr>
+
+<tr>
+<td class='normal' valign='top'>4</td>
+<td class='normal' valign='top'>life update</td>
+<td class='normal' valign='top'>44444</td>
+<td class='normal' valign='top'>2026-01-01</td>
+<td class='normal' valign='top'>0</td>
+<td class='normal' valign='top'>333</td>
+<td class='normal' valign='top'>NULL</td>
+</tr>
+
+<tr>
+<td class='normal' valign='top'>7</td>
+<td class='normal' valign='top'>life update</td>
+<td class='normal' valign='top'>777777777</td>
+<td class='normal' valign='top'>2026-01-06</td>
+<td class='normal' valign='top'>1</td>
+<td class='normal' valign='top'>222</td>
+<td class='normal' valign='top'>NULL</td>
+</tr>
+
+<tr>
+<td class='normal' valign='top'>8</td>
+<td class='normal' valign='top'>article8</td>
+<td class='normal' valign='top'>888888888</td>
+<td class='normal' valign='top'>2026-01-08</td>
+<td class='normal' valign='top'>1</td>
+<td class='normal' valign='top'>NULL</td>
+<td class='normal' valign='top'>NULL</td>
+</tr>
+
+<tr>
+<td class='normal' valign='top'>11</td>
+<td class='normal' valign='top'>study hacks</td>
+<td class='normal' valign='top'>Texte exemple</td>
+<td class='normal' valign='top'>2026-01-04</td>
+<td class='normal' valign='top'>0</td>
+<td class='normal' valign='top'>333</td>
+<td class='normal' valign='top'>NULL</td>
+</tr>
+
+<tr>
+<td class='normal' valign='top'>12</td>
+<td class='normal' valign='top'>study hacks</td>
+<td class='normal' valign='top'>Texte exemple</td>
+<td class='normal' valign='top'>2026-01-03</td>
+<td class='normal' valign='top'>0</td>
+<td class='normal' valign='top'>333</td>
+<td class='normal' valign='top'>NULL</td>
+</tr>
+</table>
+<h3>
+    start transaction; <br>
+
+delete from comment  <br>
+where iduser = 559; <br>
+
+delete from article  <br>
+where iduser = 559; <br>
+
+delete from user  <br>
+where iduser = 559; <br>
+
+commit;
+</h3>
+<table border=1>
+<tr>
+<td bgcolor=silver class='medium'>iduser</td>
+<td bgcolor=silver class='medium'>name</td>
+<td bgcolor=silver class='medium'>email</td>
+<td bgcolor=silver class='medium'>password</td>
+</tr>
+
+<tr>
+<td class='normal' valign='top'>111</td>
+<td class='normal' valign='top'>amine</td>
+<td class='normal' valign='top'>amine@tst.com</td>
+<td class='normal' valign='top'>1234</td>
+</tr>
+
+<tr>
+<td class='normal' valign='top'>222</td>
+<td class='normal' valign='top'>israa</td>
+<td class='normal' valign='top'>israa@tst.com</td>
+<td class='normal' valign='top'>1234</td>
+</tr>
+
+<tr>
+<td class='normal' valign='top'>333</td>
+<td class='normal' valign='top'>khawla</td>
+<td class='normal' valign='top'>bloger@tst.com</td>
+<td class='normal' valign='top'>1234</td>
+</tr>
+
+<tr>
+<td class='normal' valign='top'>444</td>
+<td class='normal' valign='top'>hamza</td>
+<td class='normal' valign='top'>hamza@tst.com</td>
+<td class='normal' valign='top'>1234</td>
+</tr>
+
+<tr>
+<td class='normal' valign='top'>555</td>
+<td class='normal' valign='top'>salmoune</td>
+<td class='normal' valign='top'>salmoune@tst.com</td>
+<td class='normal' valign='top'>1234</td>
+</tr>
+
+<tr>
+<td class='normal' valign='top'>556</td>
+<td class='normal' valign='top'>chaima</td>
+<td class='normal' valign='top'>chaima@tst.com</td>
+<td class='normal' valign='top'>1234</td>
+</tr>
+
+<tr>
+<td class='normal' valign='top'>557</td>
+<td class='normal' valign='top'>lina</td>
+<td class='normal' valign='top'>lina@tst.com</td>
+<td class='normal' valign='top'>1234</td>
+</tr>
+
+<tr>
+<td class='normal' valign='top'>558</td>
+<td class='normal' valign='top'>ilias</td>
+<td class='normal' valign='top'>ilias@tst.com</td>
+<td class='normal' valign='top'>1234</td>
+</tr>
+
+<tr>
+<td class='normal' valign='top'>560</td>
+<td class='normal' valign='top'>elamri</td>
+<td class='normal' valign='top'>elamri@tst.com</td>
+<td class='normal' valign='top'>1234</td>
+</tr>
+</table>
+<table border=1>
+<tr>
+<td bgcolor=silver class='medium'>idcomment</td>
+<td bgcolor=silver class='medium'>content</td>
+<td bgcolor=silver class='medium'>date_comment</td>
+<td bgcolor=silver class='medium'>iduser</td>
+<td bgcolor=silver class='medium'>idarticle</td>
+</tr>
+
+<tr>
+<td class='normal' valign='top'>11</td>
+<td class='normal' valign='top'>111111111111111111111</td>
+<td class='normal' valign='top'>NULL</td>
+<td class='normal' valign='top'>111</td>
+<td class='normal' valign='top'>4</td>
+</tr>
+
+<tr>
+<td class='normal' valign='top'>22</td>
+<td class='normal' valign='top'>22222222222</td>
+<td class='normal' valign='top'>NULL</td>
+<td class='normal' valign='top'>111</td>
+<td class='normal' valign='top'>2</td>
+</tr>
+
+<tr>
+<td class='normal' valign='top'>33</td>
+<td class='normal' valign='top'>333333333333333</td>
+<td class='normal' valign='top'>NULL</td>
+<td class='normal' valign='top'>333</td>
+<td class='normal' valign='top'>2</td>
+</tr>
+
+<tr>
+<td class='normal' valign='top'>44</td>
+<td class='normal' valign='top'>4444</td>
+<td class='normal' valign='top'>NULL</td>
+<td class='normal' valign='top'>333</td>
+<td class='normal' valign='top'>7</td>
+</tr>
+</table>
+<table border=1>
+<tr>
+<td bgcolor=silver class='medium'>idcomment</td>
+<td bgcolor=silver class='medium'>content</td>
+<td bgcolor=silver class='medium'>date_comment</td>
+<td bgcolor=silver class='medium'>iduser</td>
+<td bgcolor=silver class='medium'>idarticle</td>
+</tr>
+
+<tr>
+<td class='normal' valign='top'>11</td>
+<td class='normal' valign='top'>111111111111111111111</td>
+<td class='normal' valign='top'>NULL</td>
+<td class='normal' valign='top'>111</td>
+<td class='normal' valign='top'>4</td>
+</tr>
+
+<tr>
+<td class='normal' valign='top'>22</td>
+<td class='normal' valign='top'>22222222222</td>
+<td class='normal' valign='top'>NULL</td>
+<td class='normal' valign='top'>111</td>
+<td class='normal' valign='top'>2</td>
+</tr>
+
+<tr>
+<td class='normal' valign='top'>33</td>
+<td class='normal' valign='top'>333333333333333</td>
+<td class='normal' valign='top'>NULL</td>
+<td class='normal' valign='top'>333</td>
+<td class='normal' valign='top'>2</td>
+</tr>
+
+<tr>
+<td class='normal' valign='top'>44</td>
+<td class='normal' valign='top'>4444</td>
+<td class='normal' valign='top'>NULL</td>
+<td class='normal' valign='top'>333</td>
+<td class='normal' valign='top'>7</td>
+</tr>
+</table>
+</body></html>
